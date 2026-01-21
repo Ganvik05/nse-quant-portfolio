@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.env/
+
+# OS files
+.DS_Store
+
+# Images / screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Logs & cache
+*.log
+.cache/
+
+# Large / junk folders
+Screenshots/
+Archive/
+Pictures/
+
